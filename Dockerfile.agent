@@ -1,0 +1,12 @@
+FROM python:3.11.9-slim
+ENV LC_ALL=C.UTF-8 LANG=C.UTF-8 PYTHONHASHSEED=0 PYTHONDONTWRITEBYTECODE=1
+WORKDIR /task
+# Public inputs only. eval/ground_truth (hidden labels) is deliberately NOT
+# copied into the agent image; it lives in the evaluator image.
+COPY data/libe_dft/public_training.csv data/libe_dft/candidate_pool.jsonl /task/data/libe_dft/
+COPY data/nasa_pcoe/capacity_public.jsonl data/nasa_pcoe/provenance.json /task/data/nasa_pcoe/
+COPY data/calendar_aging/parameters.json data/calendar_aging/scenarios_public.jsonl data/calendar_aging/scenarios_to_predict.jsonl /task/data/calendar_aging/
+COPY data/thermal/cell_properties.json data/thermal/tasks_public.jsonl data/thermal/tasks_to_predict.jsonl /task/data/thermal/
+COPY instruction.md trace_schema.json predictions.schema.json /task/
+COPY tests/validate_submission.py /task/tests/
+CMD ["/bin/bash"]

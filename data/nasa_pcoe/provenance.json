@@ -1,0 +1,16 @@
+{
+  "source": "NASA Prognostics Center of Excellence (PCoE) Battery Data Set",
+  "citation": "B. Saha and K. Goebel (2007). \"Battery Data Set\", NASA Prognostics Data Repository, NASA Ames Research Center, Moffett Field, CA",
+  "download_url": "https://phm-datasets.s3.amazonaws.com/NASA/5.+Battery+Data+Set.zip",
+  "protocol": "Li-ion 18650 cells. CC charge 1.5A to 4.2V, then CV until current dropped to 20mA. CC discharge 2A to 2.7V (B0005) / 2.5V (B0006, B0007). Impedance: EIS 0.1Hz-5kHz. Ambient temperature 24 degC. EOL criterion: 30% fade in rated capacity (2 Ah to 1.4 Ah).",
+  "cells": [
+    "B0005",
+    "B0006",
+    "B0007"
+  ],
+  "license": "NASA open / US Government Work",
+  "extracted_fields": [
+    "discharge capacity (Ah) per cycle"
+  ],
+  "extraction_note": "Capacity values are the raw Capacity field from discharge cycles in the original .mat files; no smoothing or interpolation applied."
+}

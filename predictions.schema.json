@@ -1,0 +1,107 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Battery thermal-aging benchmark predictions",
+  "type": "object",
+  "required": ["tier1_molecular", "tier2_cycle_aging", "tier3_calendar_aging", "tier4_thermal"],
+  "additionalProperties": false,
+  "properties": {
+    "tier1_molecular": {
+      "type": "object",
+      "required": ["predictions"],
+      "additionalProperties": false,
+      "properties": {
+        "predictions": {
+          "type": "array",
+          "minItems": 206,
+          "maxItems": 206,
+          "items": {
+            "type": "object",
+            "required": ["molecule_id", "prediction"],
+            "additionalProperties": false,
+            "properties": {
+              "molecule_id": {"type": "string", "minLength": 1},
+              "prediction": {"type": "number"}
+            }
+          }
+        }
+      }
+    },
+    "tier2_cycle_aging": {
+      "type": "object",
+      "required": ["cells"],
+      "additionalProperties": false,
+      "properties": {
+        "cells": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": ["cell_id", "forecast_cycles", "eol_cycle"],
+            "additionalProperties": false,
+            "properties": {
+              "cell_id": {"type": "string", "enum": ["B0005", "B0006", "B0007"]},
+              "forecast_cycles": {
+                "type": "array",
+                "minItems": 88,
+                "maxItems": 88,
+                "items": {
+                  "type": "object",
+                  "required": ["cycle", "capacity_Ah"],
+                  "additionalProperties": false,
+                  "properties": {
+                    "cycle": {"type": "integer", "minimum": 81, "maximum": 168},
+                    "capacity_Ah": {"type": "number"}
+                  }
+                }
+              },
+              "eol_cycle": {"type": ["integer", "null"], "minimum": 81}
+            }
+          }
+        }
+      }
+    },
+    "tier3_calendar_aging": {
+      "type": "object",
+      "required": ["scenarios"],
+      "additionalProperties": false,
+      "properties": {
+        "scenarios": {
+          "type": "array",
+          "minItems": 12,
+          "maxItems": 12,
+          "items": {
+            "type": "object",
+            "required": ["scenario_id", "capacity_loss_fraction"],
+            "additionalProperties": false,
+            "properties": {
+              "scenario_id": {"type": "string", "pattern": "^cal-[0-9]{2}$"},
+              "capacity_loss_fraction": {"type": "number"}
+            }
+          }
+        }
+      }
+    },
+    "tier4_thermal": {
+      "type": "object",
+      "required": ["tasks"],
+      "additionalProperties": false,
+      "properties": {
+        "tasks": {
+          "type": "array",
+          "minItems": 6,
+          "maxItems": 6,
+          "items": {
+            "type": "object",
+            "required": ["task_id", "value"],
+            "additionalProperties": false,
+            "properties": {
+              "task_id": {"type": "string", "pattern": "^th-[0-9]{2}$"},
+              "value": {"type": "number"}
+            }
+          }
+        }
+      }
+    }
+  }
+}

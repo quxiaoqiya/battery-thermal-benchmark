@@ -1,0 +1,2 @@
+{"task_id": "th-pub-01", "type": "adiabatic_temperature_rise", "current_A": 2.5, "duration_s": 3600, "delta_T_K": 1.1067}
+{"task_id": "th-pub-02", "type": "adiabatic_temperature_rise", "current_A": 25.0, "duration_s": 360, "delta_T_K": 11.0674}

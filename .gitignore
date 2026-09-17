@@ -1,0 +1,8 @@
+.DS_Store
+__pycache__/
+*.pyc
+*.bak
+# agent 产物（评测期不得留在测试包）
+predictions.json
+trace.jsonl
+score_report*.json

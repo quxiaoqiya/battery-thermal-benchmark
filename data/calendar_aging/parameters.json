@@ -1,0 +1,53 @@
+{
+  "model": "Qloss = a1 * exp(a2 * SOC) * b1 * exp(b2 / T_K) * t_years^c1",
+  "Qloss_unit": "fraction of nominal capacity lost",
+  "T_unit": "Kelvin",
+  "t_unit": "years",
+  "SOC_unit": "fraction (0-1)",
+  "source": "Ali, H., Beltran, H., Lindsey, N.J., Pecht, M. (2023). Assessment of the calendar aging of lithium-ion batteries for a long-term space missions. Frontiers in Energy Research 11:1108269. CC BY 4.0. Parameters fitted to published calendar aging experiments including Keil et al. 2016 (J. Electrochem. Soc. 163 A1872).",
+  "doi": "10.3389/fenrg.2023.1108269",
+  "fitting_parameters": {
+    "NMC": {
+      "a1": 0.03304,
+      "a2": 0.5036,
+      "b1": 385.3,
+      "b2": -2708,
+      "c1": 0.51
+    },
+    "LFP": {
+      "a1": 0.00157,
+      "a2": 1.317,
+      "b1": 142300,
+      "b2": -3492,
+      "c1": 0.48
+    },
+    "LMO": {
+      "a1": 0.3737,
+      "a2": 1.066,
+      "b1": 1410,
+      "b2": -4421,
+      "c1": 0.8
+    },
+    "NCA": {
+      "a1": 0.0132,
+      "a2": 0.3442,
+      "b1": 10571,
+      "b2": -2900,
+      "c1": 0.4
+    },
+    "LCO": {
+      "a1": 0.01329,
+      "a2": 0.9,
+      "b1": 4550,
+      "b2": -3290,
+      "c1": 0.7
+    },
+    "LTO": {
+      "a1": 0.6129,
+      "a2": 0.5274,
+      "b1": 2191,
+      "b2": -3970,
+      "c1": 0.5988
+    }
+  }
+}

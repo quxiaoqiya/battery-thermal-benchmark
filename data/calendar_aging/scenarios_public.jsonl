@@ -1,0 +1,6 @@
+{"chemistry": "NMC", "soc": 0.5, "temperature_C": 20, "time_years": 1, "capacity_loss_fraction": 0.00159353}
+{"chemistry": "NMC", "soc": 0.5, "temperature_C": 40, "time_years": 1, "capacity_loss_fraction": 0.00287464}
+{"chemistry": "LFP", "soc": 0.5, "temperature_C": 20, "time_years": 5, "capacity_loss_fraction": 0.0062702}
+{"chemistry": "NCA", "soc": 0.7, "temperature_C": 45, "time_years": 1, "capacity_loss_fraction": 0.01952761}
+{"chemistry": "LCO", "soc": 0.5, "temperature_C": 50, "time_years": 2, "capacity_loss_fraction": 0.00583612}
+{"chemistry": "NMC", "soc": 0.1, "temperature_C": 20, "time_years": 1, "capacity_loss_fraction": 0.00130279}

@@ -1,0 +1,6 @@
+{"task_id": "th-01", "type": "adiabatic_temperature_rise", "current_A": 1.25, "duration_s": 7200}
+{"task_id": "th-02", "type": "adiabatic_temperature_rise", "current_A": 5.0, "duration_s": 1800}
+{"task_id": "th-03", "type": "adiabatic_temperature_rise", "current_A": 12.5, "duration_s": 720}
+{"task_id": "th-04", "type": "adiabatic_temperature_rise", "current_A": 40.0, "duration_s": 225}
+{"task_id": "th-05", "type": "radial_fourier_time_constant"}
+{"task_id": "th-06", "type": "volumetric_heat_capacity"}

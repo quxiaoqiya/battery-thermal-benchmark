@@ -1,0 +1,25 @@
+{
+  "cell": "A123 Systems ANR26650M1-B (LiFePO4/graphite, 26650 cylindrical)",
+  "mass_kg": 0.076,
+  "mass_source": "A123 Systems ANR26650M1-B datasheet: Cell Weight 76 g",
+  "specific_heat_J_per_kgK": 1605,
+  "specific_heat_uncertainty": 80,
+  "radial_thermal_conductivity_W_per_mK": 0.15,
+  "radial_k_uncertainty": 0.01,
+  "axial_thermal_conductivity_W_per_mK": 32.0,
+  "axial_k_uncertainty": 1.6,
+  "thermal_source": "Drake, Wetz, Ostanek, Miller, Heinzel, Jain (2014). Measurement of anisotropic thermophysical properties of cylindrical Li-ion cells. J. Power Sources 252:298-304. DOI 10.1016/j.jpowsour.2013.11.107. Values for 26650 LiFePO4 cell.",
+  "diameter_m": 0.026,
+  "height_m": 0.065,
+  "dimension_source": "A123 datasheet: 26mm x 65mm nominal",
+  "nominal_capacity_Ah": 2.5,
+  "nominal_voltage_V": 3.3,
+  "internal_resistance_ohm": 0.006,
+  "resistance_source": "A123 datasheet: Internal Impedance (1kHz AC typical) 6 milliohm; consistent with NASA PCoE B0005 Re+Rct ~ 0.11 ohm at EIS low frequency (electrochemical, not 1kHz)",
+  "operating_temperature_range_C": [
+    -30,
+    65
+  ],
+  "absolute_max_temperature_C": 85,
+  "measured_temperature_rise_reference": "Giammichele, DAlessandro, Falone, Ricci (2021). Thermal Behaviour of a Cylindrical Li-Ion Battery. Tecnica Italiana 65(2-4):218-223. DOI 10.18280/ti-ijes.652-412. Measured A123 26650 surface temperature rise: ~10 degC above ambient at low C-rate, ~45 degC above ambient at 10C discharge, ambient 21-23 degC."
+}

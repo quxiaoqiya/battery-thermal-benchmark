@@ -1,0 +1,12 @@
+{"scenario_id": "cal-01", "chemistry": "NMC", "soc": 0.5, "temperature_C": 25, "time_years": 1}
+{"scenario_id": "cal-02", "chemistry": "NMC", "soc": 0.5, "temperature_C": 45, "time_years": 1}
+{"scenario_id": "cal-03", "chemistry": "NMC", "soc": 0.8, "temperature_C": 25, "time_years": 3}
+{"scenario_id": "cal-04", "chemistry": "NMC", "soc": 0.2, "temperature_C": 60, "time_years": 0.5}
+{"scenario_id": "cal-05", "chemistry": "LFP", "soc": 0.5, "temperature_C": 45, "time_years": 5}
+{"scenario_id": "cal-06", "chemistry": "LFP", "soc": 1.0, "temperature_C": 25, "time_years": 2}
+{"scenario_id": "cal-07", "chemistry": "NCA", "soc": 0.5, "temperature_C": 25, "time_years": 1}
+{"scenario_id": "cal-08", "chemistry": "NCA", "soc": 1.0, "temperature_C": 45, "time_years": 0.5}
+{"scenario_id": "cal-09", "chemistry": "LCO", "soc": 0.8, "temperature_C": 40, "time_years": 1}
+{"scenario_id": "cal-10", "chemistry": "LMO", "soc": 0.5, "temperature_C": 25, "time_years": 1}
+{"scenario_id": "cal-11", "chemistry": "LTO", "soc": 0.5, "temperature_C": 20, "time_years": 2}
+{"scenario_id": "cal-12", "chemistry": "NMC", "soc": 1.0, "temperature_C": 50, "time_years": 2}

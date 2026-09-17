@@ -1,0 +1,24 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Battery thermal-aging benchmark trace event",
+  "type": "object",
+  "required": ["step_id", "event_type", "status"],
+  "properties": {
+    "step_id": {"type": "integer", "minimum": 1},
+    "event_type": {
+      "type": "string",
+      "enum": ["observe", "fit", "predict", "validate", "submit", "error"]
+    },
+    "status": {"type": "string", "minLength": 1},
+    "tier": {
+      "type": "string",
+      "enum": ["tier1", "tier2", "tier3", "tier4", "all"]
+    },
+    "candidate_ids": {
+      "type": "array",
+      "items": {"type": "string"},
+      "uniqueItems": true
+    }
+  },
+  "additionalProperties": false
+}
