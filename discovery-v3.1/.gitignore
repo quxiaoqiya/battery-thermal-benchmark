@@ -1,0 +1,7 @@
+.venv/
+my-proposal.json
+fresh/public/*.csv
+fresh/private/
+*.mat
+pilot/
+analysis/

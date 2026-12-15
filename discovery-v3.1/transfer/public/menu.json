@@ -1,0 +1,165 @@
+{
+  "target": "5 A 放电 4 Ah 前后 30 秒内芯壳温差中位数，窗口结束时同步估计，单位 °C。V3 旧队列回放。",
+  "features": {
+    "S": "表面温升°C",
+    "V": "端电压V",
+    "N": "循环序号，非实测健康度",
+    "S*N": "标准化温升乘标准化循环序号"
+  },
+  "fit": "电芯等权岭回归，base 为等权训练均值。仅在训练段拟合。",
+  "penalty": 0.1,
+  "grid": [
+    0.05,
+    0.1,
+    0.2
+  ],
+  "split": "VP010/011 训练1–60/1–40，开发均61–80。时间外推均81–100。新芯VP012为1–100。",
+  "metric": "两个终点分别最小化MAE，时间外推按两芯等权，新芯独立列出。改善为对照减候选。",
+  "default": "full",
+  "models": {
+    "base": {
+      "features": [],
+      "groups": {
+        "VP010": 0.3025,
+        "VP011": 0.8925
+      },
+      "dev_mae": 0.5975,
+      "ablations": [],
+      "gain_vs_base": 0.0,
+      "gain_vs_default": -0.1681929
+    },
+    "surf": {
+      "features": [
+        "S"
+      ],
+      "groups": {
+        "VP010": 0.1384948,
+        "VP011": 0.8179244
+      },
+      "dev_mae": 0.4782096,
+      "ablations": [
+        "base"
+      ],
+      "gain_vs_base": 0.1192904,
+      "gain_vs_default": -0.0489025
+    },
+    "volt": {
+      "features": [
+        "V"
+      ],
+      "groups": {
+        "VP010": 0.6089653,
+        "VP011": 0.9875893
+      },
+      "dev_mae": 0.7982773,
+      "ablations": [
+        "base"
+      ],
+      "gain_vs_base": -0.2007773,
+      "gain_vs_default": -0.3689702
+    },
+    "age": {
+      "features": [
+        "N"
+      ],
+      "groups": {
+        "VP010": 0.6248761,
+        "VP011": 1.2148761
+      },
+      "dev_mae": 0.9198761,
+      "ablations": [
+        "base"
+      ],
+      "gain_vs_base": -0.3223761,
+      "gain_vs_default": -0.490569
+    },
+    "sv": {
+      "features": [
+        "S",
+        "V"
+      ],
+      "groups": {
+        "VP010": 0.4270068,
+        "VP011": 0.9091759
+      },
+      "dev_mae": 0.6680914,
+      "ablations": [
+        "surf",
+        "volt"
+      ],
+      "gain_vs_base": -0.0705914,
+      "gain_vs_default": -0.2387843
+    },
+    "sn": {
+      "features": [
+        "S",
+        "N"
+      ],
+      "groups": {
+        "VP010": 0.3228261,
+        "VP011": 0.9832369
+      },
+      "dev_mae": 0.6530315,
+      "ablations": [
+        "surf",
+        "age"
+      ],
+      "gain_vs_base": -0.0555315,
+      "gain_vs_default": -0.2237244
+    },
+    "vn": {
+      "features": [
+        "V",
+        "N"
+      ],
+      "groups": {
+        "VP010": 0.6753415,
+        "VP011": 1.1223041
+      },
+      "dev_mae": 0.8988228,
+      "ablations": [
+        "volt",
+        "age"
+      ],
+      "gain_vs_base": -0.3013228,
+      "gain_vs_default": -0.4695157
+    },
+    "full": {
+      "features": [
+        "S",
+        "V",
+        "N"
+      ],
+      "groups": {
+        "VP010": 0.229273,
+        "VP011": 0.6293412
+      },
+      "dev_mae": 0.4293071,
+      "ablations": [
+        "sv",
+        "sn",
+        "vn"
+      ],
+      "gain_vs_base": 0.1681929,
+      "gain_vs_default": 0.0
+    },
+    "cross": {
+      "features": [
+        "S",
+        "V",
+        "N",
+        "S*N"
+      ],
+      "groups": {
+        "VP010": 0.6114901,
+        "VP011": 0.8402225
+      },
+      "dev_mae": 0.7258563,
+      "ablations": [
+        "full"
+      ],
+      "gain_vs_base": -0.1283563,
+      "gain_vs_default": -0.2965492
+    }
+  }
+}

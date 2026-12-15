@@ -1,0 +1,9 @@
+{
+  "claim": "在负载相近时，带载初段的压降可能有助于预测新电芯的后续温升。",
+  "alternative": "初始偏差和早期温升已包含足够信息，压降可能只反映测量差异。",
+  "base": ["load", "offset", "rise"],
+  "add": "sag",
+  "expect": "cell",
+  "probe": "leave_cell",
+  "falsifier": "若加压降后整芯误差增加，且至少三种工况都输给同一对照，就放弃该主张。"
+}

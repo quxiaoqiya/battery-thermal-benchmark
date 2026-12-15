@@ -1,0 +1,1752 @@
+{
+  "levels_A": [
+    1.45,
+    2.9,
+    5.8,
+    11.6,
+    17.4
+  ],
+  "train": [
+    {
+      "id": "pb039cd8422",
+      "ambient_C": 25,
+      "block_Ah": 2.755,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 2.9968,
+          "energy_Wh": 0.012021229232877507,
+          "mean_voltage_V": 3.046768627372646,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 2.71886,
+          "energy_Wh": 0.02239889409288033,
+          "mean_voltage_V": 2.8379739336417042,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 2.49948,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "p171dd6e24d",
+      "ambient_C": 25,
+      "block_Ah": 2.61,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.21425,
+          "energy_Wh": 0.012748596577240942,
+          "mean_voltage_V": 3.231416848470697,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.05406,
+          "energy_Wh": 0.024448250201140928,
+          "mean_voltage_V": 3.0976703304853426,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 2.69313,
+          "energy_Wh": 0.04453382262726205,
+          "mean_voltage_V": 2.8207684113655858,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 2.49819,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "p93b12c6b71",
+      "ambient_C": 25,
+      "block_Ah": 2.465,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.3114,
+          "energy_Wh": 0.013096089483586412,
+          "mean_voltage_V": 3.3190817651602385,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.22133,
+          "energy_Wh": 0.02555518998670772,
+          "mean_voltage_V": 3.2378137748456597,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.02511,
+          "energy_Wh": 0.048390968197122554,
+          "mean_voltage_V": 3.0651624329348492,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 2.5651,
+          "energy_Wh": 0.08504407543644472,
+          "mean_voltage_V": 2.6932634639064257,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 2.49819,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "pc59e8dae2b",
+      "ambient_C": 25,
+      "block_Ah": 2.32,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.39375,
+          "energy_Wh": 0.013415589097963644,
+          "mean_voltage_V": 3.399996789627119,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.32491,
+          "energy_Wh": 0.026342574748700318,
+          "mean_voltage_V": 3.3375937572200716,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.18273,
+          "energy_Wh": 0.050657410242396235,
+          "mean_voltage_V": 3.2086717512216545,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 2.88614,
+          "energy_Wh": 0.0929713880326763,
+          "mean_voltage_V": 2.9443007403522783,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 2.51427,
+          "energy_Wh": 0.12513631035358977,
+          "mean_voltage_V": 2.6419570959637975,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "p60ebfd67b6",
+      "ambient_C": 25,
+      "block_Ah": 2.175,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.45423,
+          "energy_Wh": 0.013649737129212662,
+          "mean_voltage_V": 3.459670306809484,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.39311,
+          "energy_Wh": 0.026867606190940363,
+          "mean_voltage_V": 3.404116240100619,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.26765,
+          "energy_Wh": 0.0519502196638318,
+          "mean_voltage_V": 3.2905612368878856,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 3.01481,
+          "energy_Wh": 0.09666042690740434,
+          "mean_voltage_V": 3.061127430527285,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 2.73495,
+          "energy_Wh": 0.13343203094256506,
+          "mean_voltage_V": 2.8171253138194765,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "p85b3486720",
+      "ambient_C": 25,
+      "block_Ah": 2.03,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.49412,
+          "energy_Wh": 0.013805298497077626,
+          "mean_voltage_V": 3.4992618484625773,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.43686,
+          "energy_Wh": 0.027208969057501697,
+          "mean_voltage_V": 3.4474572867169173,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.31977,
+          "energy_Wh": 0.05275290638345962,
+          "mean_voltage_V": 3.3413642824271936,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 3.08494,
+          "energy_Wh": 0.09875028254435343,
+          "mean_voltage_V": 3.1272927489017257,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 2.83596,
+          "energy_Wh": 0.1376835559900128,
+          "mean_voltage_V": 2.906864540201239,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "p7448ae3e7e",
+      "ambient_C": 25,
+      "block_Ah": 1.74,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.5488,
+          "energy_Wh": 0.01402069411711048,
+          "mean_voltage_V": 3.553753733892085,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.49348,
+          "energy_Wh": 0.02765264671808538,
+          "mean_voltage_V": 3.503554267121869,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.38217,
+          "energy_Wh": 0.053712912211921274,
+          "mean_voltage_V": 3.402142706785585,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 3.16086,
+          "energy_Wh": 0.10102770356351787,
+          "mean_voltage_V": 3.199376559250274,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 2.93503,
+          "energy_Wh": 0.141870131187298,
+          "mean_voltage_V": 2.995258883337927,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "paba653eb59",
+      "ambient_C": 25,
+      "block_Ah": 1.45,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.61057,
+          "energy_Wh": 0.01426430338924624,
+          "mean_voltage_V": 3.615266773186288,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.55524,
+          "energy_Wh": 0.028141162371761515,
+          "mean_voltage_V": 3.565389411193659,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.44651,
+          "energy_Wh": 0.05470826376464783,
+          "mean_voltage_V": 3.4652557955946133,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 3.23227,
+          "energy_Wh": 0.10316402075773876,
+          "mean_voltage_V": 3.2670823747569657,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 3.01224,
+          "energy_Wh": 0.14528951331981993,
+          "mean_voltage_V": 3.067447425110784,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "pfab2b98336",
+      "ambient_C": 25,
+      "block_Ah": 1.16,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.70707,
+          "energy_Wh": 0.014655257751393322,
+          "mean_voltage_V": 3.714720116770244,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.65046,
+          "energy_Wh": 0.028915690233686342,
+          "mean_voltage_V": 3.6637967796595876,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.54108,
+          "energy_Wh": 0.056225855987519065,
+          "mean_voltage_V": 3.5613783888628308,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 3.32942,
+          "energy_Wh": 0.1062301010403506,
+          "mean_voltage_V": 3.3641823827992203,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 3.11067,
+          "energy_Wh": 0.14985486619695718,
+          "mean_voltage_V": 3.163825435002763,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "p0a590b6729",
+      "ambient_C": 25,
+      "block_Ah": 0.87,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.801,
+          "energy_Wh": 0.015026101450078579,
+          "mean_voltage_V": 3.8086057470169834,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.73988,
+          "energy_Wh": 0.02962761866251673,
+          "mean_voltage_V": 3.7538642800300788,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.62858,
+          "energy_Wh": 0.057624666051413906,
+          "mean_voltage_V": 3.65005687897004,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 3.4182,
+          "energy_Wh": 0.10903988138994282,
+          "mean_voltage_V": 3.4531540680888893,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 3.20267,
+          "energy_Wh": 0.15429603279946855,
+          "mean_voltage_V": 3.257600227268451,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "pd0360288e0",
+      "ambient_C": 25,
+      "block_Ah": 0.58,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.88464,
+          "energy_Wh": 0.015354775789868175,
+          "mean_voltage_V": 3.892252601616527,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.82288,
+          "energy_Wh": 0.030281352119139265,
+          "mean_voltage_V": 3.8366272483774755,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.71029,
+          "energy_Wh": 0.058906762398457026,
+          "mean_voltage_V": 3.7311572682136975,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 3.49734,
+          "energy_Wh": 0.11154180657541657,
+          "mean_voltage_V": 3.5323960675215007,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 3.28181,
+          "energy_Wh": 0.15799867952580765,
+          "mean_voltage_V": 3.335759455045217,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "pcc7c1df95a",
+      "ambient_C": 25,
+      "block_Ah": 0.29,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.99659,
+          "energy_Wh": 0.015795763868916596,
+          "mean_voltage_V": 4.00340924983195,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.93354,
+          "energy_Wh": 0.031141998149284512,
+          "mean_voltage_V": 3.9457782647405404,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.81516,
+          "energy_Wh": 0.060569064861531276,
+          "mean_voltage_V": 3.836457027604971,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 3.59255,
+          "energy_Wh": 0.11459955416812444,
+          "mean_voltage_V": 3.6291819867468837,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 3.36866,
+          "energy_Wh": 0.1622519966486465,
+          "mean_voltage_V": 3.4255988850890753,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "pfc9d6c93ad",
+      "ambient_C": 25,
+      "block_Ah": 0.145,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 4.04162,
+          "energy_Wh": 0.015968384481598253,
+          "mean_voltage_V": 4.047251772245907,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.97729,
+          "energy_Wh": 0.03147991119784368,
+          "mean_voltage_V": 3.9885985627141625,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.85762,
+          "energy_Wh": 0.06119673494569368,
+          "mean_voltage_V": 3.876200940982729,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 3.6318,
+          "energy_Wh": 0.11573441778355448,
+          "mean_voltage_V": 3.6651351798794756,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 3.41048,
+          "energy_Wh": 0.16401145608745088,
+          "mean_voltage_V": 3.462735984211987,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "pa83cc907c2",
+      "ambient_C": 25,
+      "block_Ah": 0.0,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 4.10403,
+          "energy_Wh": 0.016215792686162144,
+          "mean_voltage_V": 4.110342761756648,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 4.03262,
+          "energy_Wh": 0.03191964348670261,
+          "mean_voltage_V": 4.04432688240998,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.89944,
+          "energy_Wh": 0.06187883738109867,
+          "mean_voltage_V": 3.9194830002616605,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 3.65882,
+          "energy_Wh": 0.11655698774568157,
+          "mean_voltage_V": 3.6912520421715307,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 3.43557,
+          "energy_Wh": 0.16488215511296933,
+          "mean_voltage_V": 3.481136794521194,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "p50fec99e75",
+      "ambient_C": 10,
+      "block_Ah": 2.61,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 2.8945,
+          "energy_Wh": 0.011890813117641409,
+          "mean_voltage_V": 3.0138990672441794,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 2.49883,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        1,
+        1
+      ]
+    },
+    {
+      "id": "pd64adddfbf",
+      "ambient_C": 10,
+      "block_Ah": 2.465,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.13641,
+          "energy_Wh": 0.012523480569020945,
+          "mean_voltage_V": 3.1741690066350454,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 2.89193,
+          "energy_Wh": 0.023520023856642275,
+          "mean_voltage_V": 2.979938755867458,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 2.49948,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        2,
+        2
+      ]
+    },
+    {
+      "id": "pb920458968",
+      "ambient_C": 10,
+      "block_Ah": 2.32,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.3114,
+          "energy_Wh": 0.013111057328319372,
+          "mean_voltage_V": 3.3233619248522333,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.17179,
+          "energy_Wh": 0.02525170754826416,
+          "mean_voltage_V": 3.199331136296968,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 2.89386,
+          "energy_Wh": 0.04672100524796961,
+          "mean_voltage_V": 2.959317385726831,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 2.49948,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        3,
+        3
+      ]
+    },
+    {
+      "id": "p01517549b2",
+      "ambient_C": 10,
+      "block_Ah": 2.175,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.40212,
+          "energy_Wh": 0.013452514232518068,
+          "mean_voltage_V": 3.4099314900743702,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.30175,
+          "energy_Wh": 0.026192031310978952,
+          "mean_voltage_V": 3.3185115765944393,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.10102,
+          "energy_Wh": 0.04950791385631653,
+          "mean_voltage_V": 3.1358668768687883,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 2.70342,
+          "energy_Wh": 0.08794286461843728,
+          "mean_voltage_V": 2.7850438192202924,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 2.49883,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "p3220775892",
+      "ambient_C": 10,
+      "block_Ah": 2.03,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.45037,
+          "energy_Wh": 0.013640920971619161,
+          "mean_voltage_V": 3.4575253168636397,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.36609,
+          "energy_Wh": 0.026675774083629436,
+          "mean_voltage_V": 3.3798701311336163,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.19302,
+          "energy_Wh": 0.050863343490737616,
+          "mean_voltage_V": 3.221787677653205,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 2.85912,
+          "energy_Wh": 0.09212535390616568,
+          "mean_voltage_V": 2.9175328796288458,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 2.49948,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        4,
+        4
+      ]
+    },
+    {
+      "id": "pc6c3d86b8d",
+      "ambient_C": 10,
+      "block_Ah": 1.74,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.51471,
+          "energy_Wh": 0.01389465249511698,
+          "mean_voltage_V": 3.52160173422812,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.43686,
+          "energy_Wh": 0.027228832381190213,
+          "mean_voltage_V": 3.4498357417886694,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.28052,
+          "energy_Wh": 0.05219976534461271,
+          "mean_voltage_V": 3.306406484234964,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 2.97943,
+          "energy_Wh": 0.09565364616862179,
+          "mean_voltage_V": 3.029207481564885,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 2.66868,
+          "energy_Wh": 0.1306698906081886,
+          "mean_voltage_V": 2.7588202611186086,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "p6cdeacd37f",
+      "ambient_C": 10,
+      "block_Ah": 1.45,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.57647,
+          "energy_Wh": 0.014137417305400017,
+          "mean_voltage_V": 3.583109584458757,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.50055,
+          "energy_Wh": 0.02772874544551117,
+          "mean_voltage_V": 3.5132686065819105,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.34936,
+          "energy_Wh": 0.053266640112939294,
+          "mean_voltage_V": 3.3738770827519753,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 3.05985,
+          "energy_Wh": 0.09805836601157432,
+          "mean_voltage_V": 3.105356451246243,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 2.76133,
+          "energy_Wh": 0.13470656455001187,
+          "mean_voltage_V": 2.8440131170626066,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "pfcba403dce",
+      "ambient_C": 10,
+      "block_Ah": 1.16,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.66332,
+          "energy_Wh": 0.014485486822155185,
+          "mean_voltage_V": 3.671312918628869,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.58676,
+          "energy_Wh": 0.028416934921640494,
+          "mean_voltage_V": 3.600479448578564,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.44072,
+          "energy_Wh": 0.05467771719146852,
+          "mean_voltage_V": 3.4633060217725267,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 3.15764,
+          "energy_Wh": 0.10103857004412499,
+          "mean_voltage_V": 3.199761737481685,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 2.86491,
+          "energy_Wh": 0.13928206751368466,
+          "mean_voltage_V": 2.940624648925036,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "paf56745871",
+      "ambient_C": 10,
+      "block_Ah": 0.87,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.7624,
+          "energy_Wh": 0.014884764631464346,
+          "mean_voltage_V": 3.7726813104618406,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.68069,
+          "energy_Wh": 0.029176099486598998,
+          "mean_voltage_V": 3.6966291770129835,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.53143,
+          "energy_Wh": 0.0561221779034854,
+          "mean_voltage_V": 3.5548010637785676,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 3.249,
+          "energy_Wh": 0.1039309411332147,
+          "mean_voltage_V": 3.2913557176961907,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 2.96013,
+          "energy_Wh": 0.1438288577265091,
+          "mean_voltage_V": 3.0366299324830783,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "pa47e7db6b7",
+      "ambient_C": 10,
+      "block_Ah": 0.58,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.84861,
+          "energy_Wh": 0.015222298022152754,
+          "mean_voltage_V": 3.858243134681601,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.76047,
+          "energy_Wh": 0.02980758346530919,
+          "mean_voltage_V": 3.7766156119214918,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.60799,
+          "energy_Wh": 0.0573290374301307,
+          "mean_voltage_V": 3.6312114287891104,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 3.32298,
+          "energy_Wh": 0.1062460730228041,
+          "mean_voltage_V": 3.3646698162309514,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 3.03476,
+          "energy_Wh": 0.1472862194661789,
+          "mean_voltage_V": 3.1095982191585745,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "pe22d9f54d8",
+      "ambient_C": 10,
+      "block_Ah": 0.29,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.94962,
+          "energy_Wh": 0.015618362763965997,
+          "mean_voltage_V": 3.958615788388563,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.85633,
+          "energy_Wh": 0.03055683674369268,
+          "mean_voltage_V": 3.8714915023415317,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.69163,
+          "energy_Wh": 0.05864448323750109,
+          "mean_voltage_V": 3.71458883887285,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 3.39504,
+          "energy_Wh": 0.10850363778883211,
+          "mean_voltage_V": 3.4361722709047617,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 3.10102,
+          "energy_Wh": 0.15043564343557395,
+          "mean_voltage_V": 3.1760992503941963,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "p2ae1559b8b",
+      "ambient_C": 10,
+      "block_Ah": 0.145,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.98308,
+          "energy_Wh": 0.015746060980911653,
+          "mean_voltage_V": 3.9909648251111314,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.88271,
+          "energy_Wh": 0.030746048690932525,
+          "mean_voltage_V": 3.8955561865003085,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.71093,
+          "energy_Wh": 0.058897140882053646,
+          "mean_voltage_V": 3.7305573251619197,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 3.41177,
+          "energy_Wh": 0.10889195923906601,
+          "mean_voltage_V": 3.4484384284385383,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 3.12418,
+          "energy_Wh": 0.15124770161802129,
+          "mean_voltage_V": 3.193246040115208,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "pcdaf21138d",
+      "ambient_C": 10,
+      "block_Ah": 0.0,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 4.00945,
+          "energy_Wh": 0.015852209965755835,
+          "mean_voltage_V": 4.017955479757845,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.89558,
+          "energy_Wh": 0.03085171261699023,
+          "mean_voltage_V": 3.9089113254679546,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.71158,
+          "energy_Wh": 0.05891061540157358,
+          "mean_voltage_V": 3.7314993381411687,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 3.40662,
+          "energy_Wh": 0.10854567962708805,
+          "mean_voltage_V": 3.4374677271703304,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 3.12676,
+          "energy_Wh": 0.15069401090249793,
+          "mean_voltage_V": 3.181553258428545,
+          "complete": true
+        }
+      ],
+      "limits": [
+        5,
+        5
+      ]
+    },
+    {
+      "id": "pe14fc0a0eb",
+      "ambient_C": -10,
+      "block_Ah": 2.32,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 2.84432,
+          "energy_Wh": 0.011744474546295845,
+          "mean_voltage_V": 2.9768911369709117,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 2.49948,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        1,
+        0
+      ]
+    },
+    {
+      "id": "pf08fa7501c",
+      "ambient_C": -10,
+      "block_Ah": 2.175,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.0888,
+          "energy_Wh": 0.012374701161234892,
+          "mean_voltage_V": 3.136604879552257,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 2.81858,
+          "energy_Wh": 0.022902979347882733,
+          "mean_voltage_V": 2.9018260221786267,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 2.49948,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        2,
+        1
+      ]
+    },
+    {
+      "id": "pf154c0c681",
+      "ambient_C": -10,
+      "block_Ah": 2.03,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.2149,
+          "energy_Wh": 0.012778850433105714,
+          "mean_voltage_V": 3.2390735736569707,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.00902,
+          "energy_Wh": 0.024067316031122804,
+          "mean_voltage_V": 3.0492850093266264,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 2.64166,
+          "energy_Wh": 0.042894637081865895,
+          "mean_voltage_V": 2.7169513954166873,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 2.49175,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        3,
+        1
+      ]
+    },
+    {
+      "id": "p3d7eb9f02d",
+      "ambient_C": -10,
+      "block_Ah": 1.74,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.35258,
+          "energy_Wh": 0.013279709014706239,
+          "mean_voltage_V": 3.3662207182162405,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.17437,
+          "energy_Wh": 0.02524245036382313,
+          "mean_voltage_V": 3.1982506934215658,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 2.87134,
+          "energy_Wh": 0.045982530512393066,
+          "mean_voltage_V": 2.9125312486628196,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 2.49883,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "pe738bcf258",
+      "ambient_C": -10,
+      "block_Ah": 1.45,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.43686,
+          "energy_Wh": 0.013608015183886758,
+          "mean_voltage_V": 3.448943552315409,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.26444,
+          "energy_Wh": 0.02593224183632758,
+          "mean_voltage_V": 3.285691147223484,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 2.97299,
+          "energy_Wh": 0.047515887694097224,
+          "mean_voltage_V": 3.009651202279478,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 2.49948,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        3,
+        2
+      ]
+    },
+    {
+      "id": "p5226b2867b",
+      "ambient_C": -10,
+      "block_Ah": 1.16,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.52436,
+          "energy_Wh": 0.013954564735456728,
+          "mean_voltage_V": 3.5371509405041035,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.35386,
+          "energy_Wh": 0.0266390274248984,
+          "mean_voltage_V": 3.375304862564569,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.06499,
+          "energy_Wh": 0.04895919665727946,
+          "mean_voltage_V": 3.1011115742111945,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 2.57089,
+          "energy_Wh": 0.08352603362079956,
+          "mean_voltage_V": 2.6452151657884198,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 2.4969,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "p80da8b7356",
+      "ambient_C": -10,
+      "block_Ah": 0.87,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.61185,
+          "energy_Wh": 0.014302902188147146,
+          "mean_voltage_V": 3.6255291456101126,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.44072,
+          "energy_Wh": 0.02732349915967779,
+          "mean_voltage_V": 3.4618338264011896,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.15828,
+          "energy_Wh": 0.05037839668760874,
+          "mean_voltage_V": 3.190972663593765,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 2.6719,
+          "energy_Wh": 0.08659781175844852,
+          "mean_voltage_V": 2.7424160597299094,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 2.49562,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "p06f2312f61",
+      "ambient_C": -10,
+      "block_Ah": 0.58,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.68134,
+          "energy_Wh": 0.0145828539975575,
+          "mean_voltage_V": 3.6963925307716154,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.50763,
+          "energy_Wh": 0.02785533859263169,
+          "mean_voltage_V": 3.5294133158600323,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.22262,
+          "energy_Wh": 0.05137813721763039,
+          "mean_voltage_V": 3.2542756637479604,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 2.73495,
+          "energy_Wh": 0.08854556384548003,
+          "mean_voltage_V": 2.804134432905606,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 2.49948,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "p78c04f218e",
+      "ambient_C": -10,
+      "block_Ah": 0.29,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.74953,
+          "energy_Wh": 0.014862055137177742,
+          "mean_voltage_V": 3.7670279989014785,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.56103,
+          "energy_Wh": 0.028282987204847097,
+          "mean_voltage_V": 3.583512783454565,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.26444,
+          "energy_Wh": 0.052051627638730086,
+          "mean_voltage_V": 3.2968859126165584,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 2.7684,
+          "energy_Wh": 0.08958247806774612,
+          "mean_voltage_V": 2.836958671278157,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 2.49948,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        4,
+        2
+      ]
+    },
+    {
+      "id": "pc516179352",
+      "ambient_C": -10,
+      "block_Ah": 0.145,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.75726,
+          "energy_Wh": 0.014893848334183809,
+          "mean_voltage_V": 3.7752987638351514,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.56232,
+          "energy_Wh": 0.028296581167278706,
+          "mean_voltage_V": 3.585326823856054,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.26186,
+          "energy_Wh": 0.051992930838345316,
+          "mean_voltage_V": 3.293319267025289,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 2.76647,
+          "energy_Wh": 0.08937334060404019,
+          "mean_voltage_V": 2.830342419633045,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 2.49948,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        4,
+        1
+      ]
+    },
+    {
+      "id": "pabb6bb73d9",
+      "ambient_C": -10,
+      "block_Ah": 0.0,
+      "pulses": [
+        {
+          "current_A": 1.45,
+          "min_voltage_V": 3.74181,
+          "energy_Wh": 0.014871548563411842,
+          "mean_voltage_V": 3.7694451745243143,
+          "complete": true
+        },
+        {
+          "current_A": 2.9,
+          "min_voltage_V": 3.53465,
+          "energy_Wh": 0.028136415315497165,
+          "mean_voltage_V": 3.5650306211543286,
+          "complete": true
+        },
+        {
+          "current_A": 5.8,
+          "min_voltage_V": 3.22391,
+          "energy_Wh": 0.0514323741851137,
+          "mean_voltage_V": 3.2577726435190004,
+          "complete": true
+        },
+        {
+          "current_A": 11.6,
+          "min_voltage_V": 2.7343,
+          "energy_Wh": 0.08798642170784839,
+          "mean_voltage_V": 2.786404658480972,
+          "complete": true
+        },
+        {
+          "current_A": 17.4,
+          "min_voltage_V": 2.49883,
+          "energy_Wh": null,
+          "mean_voltage_V": null,
+          "complete": false
+        }
+      ],
+      "limits": [
+        4,
+        1
+      ]
+    }
+  ],
+  "query": [
+    {
+      "id": "p8925d792ad",
+      "ambient_C": 0,
+      "block_Ah": 2.465
+    },
+    {
+      "id": "pfe3b53a3cc",
+      "ambient_C": 0,
+      "block_Ah": 2.32
+    },
+    {
+      "id": "pd80ec9414e",
+      "ambient_C": 0,
+      "block_Ah": 2.175
+    },
+    {
+      "id": "p24ab714b37",
+      "ambient_C": 0,
+      "block_Ah": 2.03
+    },
+    {
+      "id": "p864672c4ed",
+      "ambient_C": 0,
+      "block_Ah": 1.74
+    },
+    {
+      "id": "pb5ff0b0afe",
+      "ambient_C": 0,
+      "block_Ah": 1.45
+    },
+    {
+      "id": "p12a06a6844",
+      "ambient_C": 0,
+      "block_Ah": 1.16
+    },
+    {
+      "id": "p6c53d6a606",
+      "ambient_C": 0,
+      "block_Ah": 0.87
+    },
+    {
+      "id": "p1add1744eb",
+      "ambient_C": 0,
+      "block_Ah": 0.58
+    },
+    {
+      "id": "p0ebc2b50ea",
+      "ambient_C": 0,
+      "block_Ah": 0.29
+    },
+    {
+      "id": "p505ebd378a",
+      "ambient_C": 0,
+      "block_Ah": 0.145
+    },
+    {
+      "id": "p78aa71cb87",
+      "ambient_C": 0,
+      "block_Ah": 0.0
+    },
+    {
+      "id": "pa45b4f4e48",
+      "ambient_C": -20,
+      "block_Ah": 2.175
+    },
+    {
+      "id": "paf804c7dc9",
+      "ambient_C": -20,
+      "block_Ah": 2.03
+    },
+    {
+      "id": "pbf160219f7",
+      "ambient_C": -20,
+      "block_Ah": 1.74
+    },
+    {
+      "id": "p9ad35fbc07",
+      "ambient_C": -20,
+      "block_Ah": 1.45
+    },
+    {
+      "id": "p5bcbeed5d0",
+      "ambient_C": -20,
+      "block_Ah": 1.16
+    },
+    {
+      "id": "pc4bbc43115",
+      "ambient_C": -20,
+      "block_Ah": 0.87
+    },
+    {
+      "id": "p2a432b15a4",
+      "ambient_C": -20,
+      "block_Ah": 0.58
+    },
+    {
+      "id": "p9aa747dfa8",
+      "ambient_C": -20,
+      "block_Ah": 0.29
+    },
+    {
+      "id": "p177a016534",
+      "ambient_C": -20,
+      "block_Ah": 0.145
+    },
+    {
+      "id": "p872c74d38f",
+      "ambient_C": -20,
+      "block_Ah": 0.0
+    }
+  ]
+}
