@@ -1,4 +1,6 @@
-**[V3.1 科学发现靶子 · 研究者入口](discovery-v3.1/README.md)**　用放电前 180 秒的观测提出温升假设，分别检验已知芯后期和未见电芯。下方保留 V1.0 四层测试说明。
+**[V3.2 科学发现靶子 · 研究者入口](discovery-v3.2/README.md)**　[七项百分制评分细则](discovery-v3.2/SCORING.md) · [研究者手册](discovery-v3.2/PARTICIPANT.md) · [下载研究包](https://github.com/quxiaoqiya/battery-thermal-benchmark/releases/tag/discovery-v3.2)
+
+用带载后 180 秒内的观测提出温升假设，分别检验已知电芯后期和未见电芯。V3.2 增加了可独立运行的百分制计算器和示例计数。[V3.1 研究材料](discovery-v3.1/README.md)仍可查阅。下方保留 V1.0 四层测试说明。
 
 ---
 

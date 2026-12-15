@@ -1,0 +1,25 @@
+{
+  "access": "Local derived features for the study. NASA catalog does not specify a redistribution license.",
+  "features": {
+    "age": "本芯放电序号，从1开始，与cycle相同；仅作历史进程代理",
+    "ambient": "环境标称温度 °C",
+    "load": "恒流放电标称电流 A，取正值",
+    "offset": "首次带载实测温度减环境标称温度 °C",
+    "rise": "120至180秒温度中位数减首次带载温度 °C",
+    "sag": "首次带载端电压减120至180秒端电压中位数 V",
+    "trend": "120至180秒温度中位数减60至120秒前温度中位数 °C",
+    "voltage": "120至180秒端电压中位数 V"
+  },
+  "group": "Aggregate by cell within protocol. Report time and cell separately.",
+  "labels": "train.csv and screen.csv contain y. query.csv has no y.",
+  "modes": {
+    "cell": "独立整芯留出",
+    "screen": "已知芯中期筛选",
+    "screen_cell": "另芯筛选",
+    "time": "已知芯后期留出",
+    "train": "已知芯前期拟合"
+  },
+  "split": "Split rows by cell assignment and discharge ordinal, not by a random row draw.",
+  "target": "以首次带载为零点，第180秒预测第600至900秒最高实测电池温度相对首次带载的升幅，单位°C",
+  "version": "nasa-window/1.0"
+}

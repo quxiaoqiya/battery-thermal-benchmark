@@ -1,0 +1,7 @@
+{
+  "submitted": 3, "valid": 3, "pairs": 3, "distinct": 2,
+  "registered": 4, "supported": 2, "opposite": 1,
+  "wins": 9, "comparisons": 16,
+  "tp": 1, "fp": 1, "fn": 0, "answered": 3, "assessable": 3,
+  "cell_wins": 1, "cell_runs": 1, "guard_passes": 1, "deployments": 2
+}
