@@ -1,6 +1,6 @@
-**[V3.2 科学发现靶子 · 研究者入口](discovery-v3.2/README.md)**　[七项百分制评分细则](discovery-v3.2/SCORING.md) · [研究者手册](discovery-v3.2/PARTICIPANT.md) · [下载研究包](https://github.com/quxiaoqiya/battery-thermal-benchmark/releases/tag/discovery-v3.2)
+**[V5.0 物理外推与安全上界盲测 · 参试者入口](discovery-v5.0/README.md)**　[完整题面与评分规则](discovery-v5.0/instruction.md) · [下载公开研究包](https://github.com/quxiaoqiya/battery-thermal-benchmark/releases/tag/discovery-v5.0)
 
-用带载后 180 秒内的观测提出温升假设，分别检验已知电芯后期和未见电芯。V3.2 增加了可独立运行的百分制计算器和示例计数。[V3.1 研究材料](discovery-v3.1/README.md)仍可查阅。下方保留 V1.0 四层测试说明。
+仅基于带载后前 180 秒真实电热轨迹，完成已知电芯后期（`time`）、10 枚独立未见电芯（`cell`）与 4 种全新未见温载工况（`regime_shift`，24 °C/4 A、4 °C/4 A、44 °C/1 A、44 °C/2 A）的点预测、95% 安全上界校准及跨工况反例构造；全部 1,332 个测试真值严格隔离，本仓仅公开无标签参试材料。历史版本 [V3.2 研究材料](discovery-v3.2/README.md)（[七项评分细则](discovery-v3.2/SCORING.md) · [研究者手册](discovery-v3.2/PARTICIPANT.md)）与 [V3.1 研究材料](discovery-v3.1/README.md) 仍可查阅。下方保留 V1.0 四层测试说明。
 
 ---
 

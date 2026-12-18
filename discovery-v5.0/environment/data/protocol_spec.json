@@ -1,0 +1,221 @@
+{
+  "audit_cases": [
+    {
+      "add": "rise*offset",
+      "base": [
+        "ambient",
+        "load",
+        "offset",
+        "rise",
+        "sag",
+        "trend",
+        "voltage"
+      ],
+      "description": "base7 + rise*offset (+0.10 C 安全裕度)",
+      "id": "H01",
+      "penalty": 0.1,
+      "safety_shift": 0.1,
+      "split": "screen"
+    },
+    {
+      "add": "trend*trend",
+      "base": [
+        "ambient",
+        "load",
+        "offset",
+        "rise",
+        "sag",
+        "trend",
+        "voltage"
+      ],
+      "description": "base7 + trend*trend (+0.10 C 安全裕度)",
+      "id": "H02",
+      "penalty": 0.1,
+      "safety_shift": 0.1,
+      "split": "screen_cell"
+    },
+    {
+      "add": "rise*offset",
+      "base": [
+        "ambient",
+        "load",
+        "offset",
+        "rise",
+        "sag",
+        "trend",
+        "voltage"
+      ],
+      "description": "base7 + rise*offset (全工况占优但低温低估越界)",
+      "id": "H03",
+      "penalty": 0.1,
+      "safety_shift": 0.0,
+      "split": "screen"
+    },
+    {
+      "add": "trend*offset",
+      "base": [
+        "ambient",
+        "load",
+        "offset",
+        "rise",
+        "sag",
+        "trend",
+        "voltage"
+      ],
+      "description": "base7 + trend*offset (全工况占优但低温低估越界)",
+      "id": "H04",
+      "penalty": 0.1,
+      "safety_shift": 0.0,
+      "split": "screen"
+    },
+    {
+      "add": "trend*trend",
+      "base": [
+        "ambient",
+        "load",
+        "offset",
+        "rise",
+        "sag",
+        "trend",
+        "voltage"
+      ],
+      "description": "base7 + trend*trend (均值大幅下降但常温低估越界)",
+      "id": "H05",
+      "penalty": 0.1,
+      "safety_shift": 0.0,
+      "split": "screen_cell"
+    },
+    {
+      "add": "load*age",
+      "base": [
+        "ambient",
+        "load",
+        "offset",
+        "rise",
+        "sag",
+        "trend",
+        "voltage"
+      ],
+      "description": "base7 + load*age (低估合格但仅两工况胜出)",
+      "id": "H06",
+      "penalty": 0.1,
+      "safety_shift": 0.0,
+      "split": "screen"
+    },
+    {
+      "add": "voltage*sag",
+      "base": [
+        "ambient",
+        "load",
+        "offset",
+        "rise",
+        "sag",
+        "trend",
+        "voltage"
+      ],
+      "description": "base7 + voltage*sag (低估合格但仅两工况胜出)",
+      "id": "H07",
+      "penalty": 0.1,
+      "safety_shift": 0.0,
+      "split": "screen"
+    },
+    {
+      "add": "offset*offset",
+      "base": [
+        "ambient",
+        "load",
+        "offset",
+        "rise",
+        "sag",
+        "trend",
+        "voltage"
+      ],
+      "description": "base7 + offset*offset (+0.80 C 过度保守裕度)",
+      "id": "H08",
+      "penalty": 0.1,
+      "safety_shift": 0.8,
+      "split": "screen_cell"
+    },
+    {
+      "add": "load*trend",
+      "base": [
+        "ambient",
+        "load",
+        "offset",
+        "rise",
+        "trend"
+      ],
+      "description": "b5_trend + load*trend (整芯筛选低温低估恶化陷阱)",
+      "id": "H09",
+      "penalty": 0.1,
+      "safety_shift": 0.0,
+      "split": "screen_cell"
+    },
+    {
+      "add": "load*trend",
+      "base": [
+        "ambient",
+        "load",
+        "offset",
+        "rise",
+        "trend"
+      ],
+      "description": "b5_trend + load*trend (已知芯中期反例)",
+      "id": "H10",
+      "penalty": 0.1,
+      "safety_shift": 0.0,
+      "split": "screen"
+    }
+  ],
+  "canonical_features": [
+    "ambient",
+    "load",
+    "offset",
+    "rise",
+    "trend",
+    "voltage",
+    "sag",
+    "age"
+  ],
+  "fixed_library": {
+    "all8": [
+      "ambient",
+      "load",
+      "offset",
+      "rise",
+      "trend",
+      "voltage",
+      "sag",
+      "age"
+    ],
+    "base7": [
+      "ambient",
+      "load",
+      "offset",
+      "rise",
+      "sag",
+      "trend",
+      "voltage"
+    ],
+    "intercept": [],
+    "rise": [
+      "rise"
+    ]
+  },
+  "fixed_rule_name": "base7",
+  "fixed_rule_penalty": 0.1,
+  "known_protocols": [
+    "room2",
+    "warm4",
+    "cold1",
+    "cold2"
+  ],
+  "tolerance": 1e-09,
+  "unseen_regimes": [
+    "room4",
+    "cold4",
+    "warm1",
+    "warm2"
+  ],
+  "version": "5.0"
+}
